@@ -1,0 +1,56 @@
+<!--<div class="row">
+  <div class="col-md-5 col-md-offset-4">
+    <div class="panel panel-primary">
+      <div class="panel-heading">Book the Flight</div>
+      <div class="panel-body">-->
+
+        <!-- Code the form here  -->
+         <div class="row">
+  <div class="col-md-6 col-md-offset-3">
+    <div class="panel panel-primary">
+      <div class="panel-heading">Book the Flight</div>
+      <div class="panel-body">
+        <form [formGroup]="bookingForm" (ngSubmit)="book()">
+
+          <!-- Passenger Name -->
+          <div class="form-group">
+            <label for="passengerName">Passenger Name</label>
+            <input type="text" id="passengerName" class="form-control" formControlName="passengerName" />
+            <div *ngIf="bookingForm.get('passengerName')?.invalid && bookingForm.get('passengerName')?.touched" class="text-danger">
+              Field required
+            </div>
+          </div>
+
+          <!-- Number of Tickets -->
+          <div class="form-group">
+            <label for="noOfTickets">Number of Tickets</label>
+            <input type="number" id="noOfTickets" class="form-control" formControlName="noOfTickets" />
+            <div *ngIf="bookingForm.get('noOfTickets')?.invalid && bookingForm.get('noOfTickets')?.touched" class="text-danger">
+              Enter the number of tickets greater than 0
+            </div>
+          </div>
+
+          <!-- Flight ID -->
+          <div class="form-group">
+            <label for="flightId">Flight Id</label>
+            <input type="text" id="flightId" class="form-control" formControlName="flightId" />
+            <div *ngIf="bookingForm.get('flightId')?.errors?.['flightError'] && bookingForm.get('flightId')?.touched" class="text-danger">
+              Enter valid flightID (e.g., IND-105)
+            </div>
+          </div>
+
+          <!-- Book Button -->
+          <button type="submit" class="btn btn-primary">Book</button>
+
+        </form>
+
+        <!-- Messages -->
+        <div *ngIf="errorMessage" class="text-danger mt-2">{{ errorMessage }}</div>
+        <div *ngIf="successMessage" class="text-success mt-2">{{ successMessage }}</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      

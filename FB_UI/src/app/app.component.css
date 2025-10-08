@@ -1,0 +1,43 @@
+.allign h1{
+
+    text-align:center;
+    
+    color:rgb(121, 16, 16)
+    
+}
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  
+}
+
+.container-fluid {
+  background-image: url('/assets/background.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: 0px;
+margin-top: 0px;
+  min-height: 100vh;
+  color: black;
+  margin-top: 10px;
+  padding-top: 0;
+  margin-top: 0px;
+  
+  
+}
+
+
+h1, h2 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.navbar {
+  margin-bottom: 0;
+  
+  
+}
+
+

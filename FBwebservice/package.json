@@ -1,0 +1,23 @@
+{
+  "name": "fbwebservice",
+  "version": "0.0.0",
+  "private": true,
+"scripts": {
+
+ 
+ "start": "node app.js",
+  "server": "node app.js"
+
+
+},
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.4",
+    "express": "^4.16.3",
+    "mongodb": "^3.0.7",
+    "mongodb-promise": "0.0.4",
+    "promise-mysql": "^3.2.1",
+    "promised-mongo": "^1.2.0",
+    "serve-favicon": "~2.4.5"
+  }
+}
